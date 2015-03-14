@@ -12,7 +12,7 @@ From the same location you can also get a developer license that will allow you 
 
 -Both of the above will be referred to as [[InstallLocation]] for the duration of this document
 
--[[setup]] is the "[http://code.google.com/p/chatterwebs/source/browse/#hg/ChatterWebs/Wowza%20Local%20Setup Repository/ChatterWebs/Wowza Local Setup]" path in the mercurial repository
+-[[setup]] is the "[https://github.com/jtsommers/chatterwebs/tree/master/ChatterWebs/Wowza%20Local%20Setup Repository/ChatterWebs/Wowza Local Setup]" path in the git repository
 
 
 
@@ -30,4 +30,4 @@ Once configured, to startup the server run startup.bat in the [[InstallLocation]
 
 To setup the client to stream from your Wowza Media server you must edit either the html-template or the html file itself and change the flashvars "saddress" (server address) parameter to "rtmp://[[YourIP]]/chatterWebs"  (line 90 of ChatterWebs/html-template/index.template.html or ChatterWebs/bin-debug/main.html)
 
-To stream accross the web, you need to forward ports 1395 and 8086 to your computer's local ip and use the ip address of your router.  (see http://www.portforward.com)
+To stream across the web, you need to forward ports 1395 and 8086 to your computer's local ip and use the ip address of your router.  (see http://www.portforward.com)
